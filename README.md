@@ -28,13 +28,13 @@ Gaps: 1 prompt(s) where a competitor appears and you don't
 ## Install
 
 ```bash
-pip install git+https://github.com/kanessharun-sudo/answershare
+pip install git+https://github.com/sharunkanan/answershare
 ```
 
 Or from source:
 
 ```bash
-git clone https://github.com/kanessharun-sudo/answershare
+git clone https://github.com/sharunkanan/answershare
 cd answershare
 pip install -e ".[dev]"
 ```

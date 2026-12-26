@@ -18,7 +18,7 @@ from .runner import AnswerCache, run_project
 from .scoring import score
 
 STARTER = """\
-# answershare project file. Docs: https://github.com/kanessharun-sudo/answershare
+# answershare project file. Docs: https://github.com/sharunkanan/answershare
 brand:
   name: Your Brand
   domain: yourbrand.com
