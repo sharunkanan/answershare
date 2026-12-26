@@ -1,0 +1,30 @@
+# Demo project. Every brand here is fictional.
+brand:
+  name: Northwind Desk
+  domain: northwinddesk.example
+  aliases: [Northwind]
+
+competitors:
+  - name: Fabrikam Support
+    domain: fabrikam.example
+    aliases: [Fabrikam]
+  - name: Contoso Helpdesk
+    domain: contoso.example
+    aliases: [Contoso]
+  - name: Tailspin Tickets
+    domain: tailspin.example
+
+prompts:
+  - What is the best help desk software for a 10 person startup?
+  - Which help desk tools have the best email ticketing?
+  - Fabrikam Support alternatives
+  - Cheapest help desk software with a free plan
+  - Help desk software with good AI reply suggestions
+
+providers:
+  - type: mock
+    model: demo
+    answers_file: demo_answers.json
+    label: demo-assistant
+
+runs: 2

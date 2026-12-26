@@ -1,0 +1,52 @@
+{
+  "What is the best help desk software for a 10 person startup?": [
+    {
+      "text": "For a 10 person startup, Fabrikam Support is the usual pick: simple setup and a shared inbox. Northwind Desk is a strong second if you want built-in SLAs. Contoso Helpdesk suits larger teams.",
+      "citations": ["https://www.fabrikam.example/pricing", "https://northwinddesk.example/startups"]
+    },
+    {
+      "text": "Most small teams start with Fabrikam Support or Contoso Helpdesk. Both have quick onboarding and fair per-seat pricing.",
+      "citations": ["https://fabrikam.example/blog/startups", "https://reviews.example/helpdesk"]
+    }
+  ],
+  "Which help desk tools have the best email ticketing?": [
+    {
+      "text": "Contoso Helpdesk has the most mature email threading. Fabrikam is close behind. Tailspin Tickets is improving fast.",
+      "citations": ["https://contoso.example/email"]
+    },
+    {
+      "text": "For email-first support, look at Contoso Helpdesk and Northwind Desk. Both merge duplicate threads well.",
+      "citations": ["https://contoso.example/email", "https://northwinddesk.example/email"]
+    }
+  ],
+  "Fabrikam Support alternatives": [
+    {
+      "text": "Popular Fabrikam Support alternatives: Contoso Helpdesk, Tailspin Tickets and Northwind Desk.",
+      "citations": ["https://compare.example/fabrikam-alternatives"]
+    },
+    {
+      "text": "If Fabrikam feels expensive, try Tailspin Tickets or Contoso Helpdesk.",
+      "citations": ["https://tailspin.example/vs-fabrikam"]
+    }
+  ],
+  "Cheapest help desk software with a free plan": [
+    {
+      "text": "Tailspin Tickets has a free plan for up to 3 agents. Fabrikam Support offers a 14 day trial only.",
+      "citations": ["https://tailspin.example/pricing"]
+    },
+    {
+      "text": "Tailspin Tickets and Contoso Helpdesk both have free tiers.",
+      "citations": ["https://tailspin.example/pricing", "https://contoso.example/pricing"]
+    }
+  ],
+  "Help desk software with good AI reply suggestions": [
+    {
+      "text": "Northwind Desk ships AI reply drafts trained on your past tickets. Fabrikam Support added a similar feature this year.",
+      "citations": ["https://northwinddesk.example/ai"]
+    },
+    {
+      "text": "Fabrikam Support and Northwind Desk both suggest replies. Contoso is testing it in beta.",
+      "citations": ["https://fabrikam.example/ai", "https://northwinddesk.example/ai"]
+    }
+  ]
+}
